@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MegaMart - Online Shopping</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-content">
+        <span class="welcome">Welcome to worldwide Megamart!</span>
+        <div class="top-bar-right">
+          <span class="location">📍 Deliver to <strong>423651</strong></span>
+          <span class="track">📦 Track your order</span>
+          <span class="offers">🏷️ All Offers</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="header-content">
+        <div class="logo">
+          <span class="menu-icon">☰</span>
+          <span class="logo-text">MegaMart</span>
+        </div>
+        <div class="search-bar">
+          <input type="text" placeholder="Search essentials, groceries and more...">
+          <button class="search-btn">🔍</button>
+        </div>
+        <div class="header-actions">
+          <a href="login.html" class="btn-signin">👤 Sign Up/Sign In</a>
+          <button class="btn-cart">🛒 Cart</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="container">
+      <ul class="nav-list">
+        <li class="nav-item active">
+          <a href="#">Groceries <span class="dropdown-icon">▼</span></a>
+        </li>
+        <li class="nav-item">
+          <a href="#">Premium Fruits <span class="dropdown-icon">▼</span></a>
+        </li>
+        <li class="nav-item">
+          <a href="#">Home & Kitchen <span class="dropdown-icon">▼</span></a>
+        </li>
+        <li class="nav-item">
+          <a href="#">Fashion <span class="dropdown-icon">▼</span></a>
+        </li>
+        <li class="nav-item">
+          <a href="#">Electronics <span class="dropdown-icon">▼</span></a>
+        </li>
+        <li class="nav-item">
+          <a href="#">Beauty <span class="dropdown-icon">▼</span></a>
+        </li>
+        <li class="nav-item">
+          <a href="#">Home Improvement <span class="dropdown-icon">▼</span></a>
+        </li>
+        <li class="nav-item">
+          <a href="#">Sports, Toys & Luggage <span class="dropdown-icon">▼</span></a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Slider -->
+  <section class="hero-slider">
+    <div class="container">
+      <div class="slider-wrapper">
+        <button class="slider-btn prev" id="prevBtn">‹</button>
+        <div class="slider-content">
+          <div class="slide active">
+            <div class="slide-text">
+              <h2>Best Deal Online on smart watches</h2>
+              <h1>SMART WEARABLE.</h1>
+              <p class="discount">UP to 80% OFF</p>
+            </div>
+            <div class="slide-image">
+              <img src="https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=500&h=500&fit=crop" alt="Smart Watch">
+            </div>
+          </div>
+        </div>
+        <button class="slider-btn next" id="nextBtn">›</button>
+        <div class="slider-dots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Smartphones Section -->
+  <section class="products-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Grab the best deal on <span class="highlight">Smartphones</span></h2>
+        <a href="#" class="view-all">View All →</a>
+      </div>
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="discount-badge">40% OFF</div>
+          <img src="https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=200&h=200&fit=crop" alt="Galaxy S22 Ultra">
+          <h3>Galaxy S22 Ultra</h3>
+          <div class="price">
+            <span class="current-price">₹32999</span>
+            <span class="original-price">₹74999</span>
+          </div>
+          <div class="savings">Save - ₹32999</div>
+        </div>
+        <div class="product-card">
+          <div class="discount-badge">40% OFF</div>
+          <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=200&h=200&fit=crop" alt="Galaxy M13">
+          <h3>Galaxy M13 (4GB | 64 GB)</h3>
+          <div class="price">
+            <span class="current-price">₹10499</span>
+            <span class="original-price">₹14999</span>
+          </div>
+          <div class="savings">Save - ₹4500</div>
+        </div>
+        <div class="product-card">
+          <div class="discount-badge">40% OFF</div>
+          <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=200&h=200&fit=crop" alt="Galaxy M33">
+          <h3>Galaxy M33 (4GB | 64 GB)</h3>
+          <div class="price">
+            <span class="current-price">₹16999</span>
+            <span class="original-price">₹24999</span>
+          </div>
+          <div class="savings">Save - ₹8000</div>
+        </div>
+        <div class="product-card">
+          <div class="discount-badge">40% OFF</div>
+          <img src="https://images.unsplash.com/photo-1605236453806-6ff36851218e?w=200&h=200&fit=crop" alt="Galaxy M53">
+          <h3>Galaxy M53 (4GB | 64 GB)</h3>
+          <div class="price">
+            <span class="current-price">₹31999</span>
+            <span class="original-price">₹40999</span>
+          </div>
+          <div class="savings">Save - ₹9000</div>
+        </div>
+        <div class="product-card">
+          <div class="discount-badge">26% OFF</div>
+          <img src="https://images.unsplash.com/photo-1580910051074-3eb694886505?w=200&h=200&fit=crop" alt="Galaxy S22">
+          <h3>Galaxy S22 Ultra</h3>
+          <div class="price">
+            <span class="current-price">₹67999</span>
+            <span class="original-price">₹85999</span>
+          </div>
+          <div class="savings">Save - ₹18000</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section class="categories-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Shop From <span class="highlight">Top Categories</span></h2>
+        <a href="#" class="view-all">View All →</a>
+      </div>
+      <div class="categories-grid">
+        <div class="category-card">
+          <div class="category-icon">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=100&h=100&fit=crop" alt="Mobile">
+          </div>
+          <p>Mobile</p>
+        </div>
+        <div class="category-card">
+          <div class="category-icon">
+            <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=100&h=100&fit=crop" alt="Cosmetics">
+          </div>
+          <p>Cosmetics</p>
+        </div>
+        <div class="category-card">
+          <div class="category-icon">
+            <img src="https://images.unsplash.com/photo-1585338107529-13afc5f02586?w=100&h=100&fit=crop" alt="Electronics">
+          </div>
+          <p>Electronics</p>
+        </div>
+        <div class="category-card">
+          <div class="category-icon">
+            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=100&h=100&fit=crop" alt="Furniture">
+          </div>
+          <p>Furniture</p>
+        </div>
+        <div class="category-card">
+          <div class="category-icon">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=100&h=100&fit=crop" alt="Watches">
+          </div>
+          <p>Watches</p>
+        </div>
+        <div class="category-card">
+          <div class="category-icon">
+            <img src="https://images.unsplash.com/photo-1466781783364-36c955e42a7f?w=100&h=100&fit=crop" alt="Decor">
+          </div>
+          <p>Decor</p>
+        </div>
+        <div class="category-card">
+          <div class="category-icon">
+            <img src="https://images.unsplash.com/photo-1484704849700-f032a568e944?w=100&h=100&fit=crop" alt="Accessories">
+          </div>
+          <p>Accessories</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Electronics Brands Section -->
+  <section class="brands-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Top <span class="highlight">Electronics Brands</span></h2>
+        <a href="#" class="view-all">View All →</a>
+      </div>
+      <div class="brands-grid">
+        <div class="brand-card">
+          <div class="brand-label">IPHONE</div>
+          <div class="brand-logo">
+            <img src="https://images.unsplash.com/photo-1621768216002-5ac171876625?w=150&h=150&fit=crop" alt="iPhone">
+          </div>
+          <div class="brand-offer">UP to 80% OFF</div>
+        </div>
+        <div class="brand-card yellow">
+          <div class="brand-label">REALME</div>
+          <div class="brand-logo">
+            <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=150&h=150&fit=crop" alt="Realme">
+          </div>
+          <div class="brand-offer">UP to 80% OFF</div>
+        </div>
+        <div class="brand-card orange">
+          <div class="brand-label">XIAOMI</div>
+          <div class="brand-logo">
+            <img src="https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=150&h=150&fit=crop" alt="Xiaomi">
+          </div>
+          <div class="brand-offer">UP to 80% OFF</div>
+        </div>
+        <div class="brand-card blue">
+          <div class="brand-label">POCO</div>
+          <div class="brand-logo">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=150&h=150&fit=crop" alt="Poco">
+          </div>
+          <div class="brand-offer">UP to 80% OFF</div>
+        </div>
+      </div>
+      <div class="slider-dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Daily Essentials Section -->
+  <section class="essentials-section">
+    <div class="container">
+      <div class="section-header">
+        <h2><span class="highlight">Daily Essentials</span></h2>
+        <a href="#" class="view-all">View All →</a>
+      </div>
+      <div class="essentials-grid">
+        <div class="essential-card">
+          <img src="https://images.unsplash.com/photo-1610348725531-843dff563e2c?w=200&h=200&fit=crop" alt="Daily Essentials">
+          <p>Daily Essentials</p>
+          <div class="discount">UP to 50% OFF</div>
+        </div>
+        <div class="essential-card">
+          <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=200&h=200&fit=crop" alt="Vegetables">
+          <p>Vegetables</p>
+          <div class="discount">UP to 50% OFF</div>
+        </div>
+        <div class="essential-card">
+          <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=200&h=200&fit=crop" alt="Fruits">
+          <p>Fruits</p>
+          <div class="discount">UP to 50% OFF</div>
+        </div>
+        <div class="essential-card">
+          <img src="https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?w=200&h=200&fit=crop" alt="Strawberry">
+          <p>Strawberry</p>
+          <div class="discount">UP to 50% OFF</div>
+        </div>
+        <div class="essential-card">
+         <img src="https://plus.unsplash.com/premium_photo-1724255863045-2ad716767715?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Mango">
+          <p>Mango</p>
+          <div class="discount">UP to 50% OFF</div>
+        </div>
+        <div class="essential-card">
+          <img src="https://www.desicomments.com/wp-content/uploads/2017/05/Cherry-Image.png" alt="Cherry">
+          <p>Cherry</p>
+          <div class="discount">UP to 50% OFF</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-column">
+          <h3>MegaMart</h3>
+          <p class="footer-text">Contact Us</p>
+          <p class="footer-contact">📞 Whats App<br>+1 202-918-2132</p>
+          <p class="footer-contact">📞 Call Us<br>+1 202-918-2132</p>
+          <div class="app-download">
+            <p>Download App</p>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="App Store" class="store-badge">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play" class="store-badge">
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4>Most Popular Categories</h4>
+          <ul class="footer-links">
+            <li><a href="#">Staples</a></li>
+            <li><a href="#">Beverages</a></li>
+            <li><a href="#">Personal Care</a></li>
+            <li><a href="#">Home Care</a></li>
+            <li><a href="#">Baby Care</a></li>
+            <li><a href="#">Vegetables & Fruits</a></li>
+            <li><a href="#">Snacks & Foods</a></li>
+            <li><a href="#">Dairy & Bakery</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Customer Services</h4>
+          <ul class="footer-links">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">E-waste Policy</a></li>
+            <li><a href="#">Cancellation & Return Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2022 All rights reserved. Reliance Retail Ltd.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Login Modal -->
+  <div class="modal-overlay" id="loginModal">
+    <div class="modal-container">
+      <button class="modal-close" id="closeModal">&times;</button>
+      
+      <div class="modal-content">
+        <div class="modal-image">
+          <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=600&h=800&fit=crop" alt="Shopping">
+          <div class="modal-image-overlay">
+            <h2>Welcome to MegaMart</h2>
+            <p>Your one-stop shop for everything you need</p>
+            <div class="features-list">
+              <div class="feature-item">
+                <span class="feature-icon">✓</span>
+                <span>Best Deals & Offers</span>
+              </div>
+              <div class="feature-item">
+                <span class="feature-icon">✓</span>
+                <span>Fast & Free Delivery</span>
+              </div>
+              <div class="feature-item">
+                <span class="feature-icon">✓</span>
+                <span>Secure Payment</span>
+              </div>
+              <div class="feature-item">
+                <span class="feature-icon">✓</span>
+                <span>24/7 Customer Support</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-form-container">
+          <div class="modal-tabs">
+            <button class="modal-tab-btn active" data-tab="signin">Sign In</button>
+            <button class="modal-tab-btn" data-tab="signup">Sign Up</button>
+          </div>
+
+          <!-- Sign In Form -->
+          <form class="modal-form active" id="modal-signin-form">
+            <h2>Welcome Back!</h2>
+            <p class="modal-form-subtitle">Sign in to continue shopping</p>
+
+            <div class="modal-form-group">
+              <label for="modal-signin-email">Email Address</label>
+              <input type="email" id="modal-signin-email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="modal-form-group">
+              <label for="modal-signin-password">Password</label>
+              <div class="modal-password-input">
+                <input type="password" id="modal-signin-password" placeholder="Enter your password" required>
+                <button type="button" class="modal-toggle-password" data-target="modal-signin-password">
+                  <span class="eye-icon">👁️</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="modal-form-options">
+              <label class="modal-checkbox-label">
+                <input type="checkbox" id="modal-remember-me">
+                <span>Remember me</span>
+              </label>
+              <a href="#" class="modal-forgot-password">Forgot Password?</a>
+            </div>
+
+            <button type="submit" class="modal-btn-submit">Sign In</button>
+
+            <div class="modal-divider">
+              <span>OR</span>
+            </div>
+
+            <div class="modal-social-login">
+              <button type="button" class="modal-btn-social modal-btn-google">
+                <img src="https://www.google.com/favicon.ico" alt="Google">
+                Continue with Google
+              </button>
+              <button type="button" class="modal-btn-social modal-btn-facebook">
+                <img src="https://www.facebook.com/favicon.ico" alt="Facebook">
+                Continue with Facebook
+              </button>
+            </div>
+
+            <p class="modal-form-footer">
+              Don't have an account? <a href="#" class="modal-switch-form" data-tab="signup">Sign Up</a>
+            </p>
+          </form>
+
+          <!-- Sign Up Form -->
+          <form class="modal-form" id="modal-signup-form">
+            <h2>Create Account</h2>
+            <p class="modal-form-subtitle">Join MegaMart today</p>
+
+            <div class="modal-form-group">
+              <label for="modal-signup-name">Full Name</label>
+              <input type="text" id="modal-signup-name" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="modal-form-group">
+              <label for="modal-signup-email">Email Address</label>
+              <input type="email" id="modal-signup-email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="modal-form-group">
+              <label for="modal-signup-phone">Phone Number</label>
+              <input type="tel" id="modal-signup-phone" placeholder="Enter your phone number" required>
+            </div>
+
+            <div class="modal-form-group">
+              <label for="modal-signup-password">Password</label>
+              <div class="modal-password-input">
+                <input type="password" id="modal-signup-password" placeholder="Create a password" required>
+                <button type="button" class="modal-toggle-password" data-target="modal-signup-password">
+                  <span class="eye-icon">👁️</span>
+                </button>
+              </div>
+              <small class="modal-password-hint">Must be at least 8 characters</small>
+            </div>
+
+            <div class="modal-form-group">
+              <label for="modal-signup-confirm-password">Confirm Password</label>
+              <div class="modal-password-input">
+                <input type="password" id="modal-signup-confirm-password" placeholder="Confirm your password" required>
+                <button type="button" class="modal-toggle-password" data-target="modal-signup-confirm-password">
+                  <span class="eye-icon">👁️</span>
+                </button>
+              </div>
+            </div>
+
+            <label class="modal-checkbox-label modal-terms-checkbox">
+              <input type="checkbox" id="modal-terms" required>
+              <span>I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a></span>
+            </label>
+
+            <button type="submit" class="modal-btn-submit">Create Account</button>
+
+            <div class="modal-divider">
+              <span>OR</span>
+            </div>
+
+            <div class="modal-social-login">
+              <button type="button" class="modal-btn-social modal-btn-google">
+                <img src="https://www.google.com/favicon.ico" alt="Google">
+                Sign up with Google
+              </button>
+              <button type="button" class="modal-btn-social modal-btn-facebook">
+                <img src="https://www.facebook.com/favicon.ico" alt="Facebook">
+                Sign up with Facebook
+              </button>
+            </div>
+
+            <p class="modal-form-footer">
+              Already have an account? <a href="#" class="modal-switch-form" data-tab="signin">Sign In</a>
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="modal-login.js"></script>
+</body>
+</html>
